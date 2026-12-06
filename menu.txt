@@ -1,3 +1,4 @@
 Espresso
 Latte
 cappucino
+Loyalty Card: Buy 9 Get 1 Free
